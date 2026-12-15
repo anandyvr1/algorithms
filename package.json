@@ -1,0 +1,16 @@
+{
+  "name": "algorithms",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "main": "src/TerminalCommandSimulation/TerminalCommandSimulation.js",
+  "scripts": {
+    "test": "node --test",
+    "test:watch": "node --test --watch",
+    "start": "run() { n=${1:-TerminalCommandSimulation}; node src/$n/$n.js; }; run",
+    "dev": "run() { n=${1:-TerminalCommandSimulation}; node --watch src/$n/$n.js; }; run"
+  },
+  "engines": {
+    "node": ">=20"
+  }
+}
