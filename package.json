@@ -7,8 +7,8 @@
   "scripts": {
     "test": "node --test",
     "test:watch": "node --test --watch",
-    "start": "run() { n=${1:-TerminalCommandSimulation}; node src/$n/$n.js; }; run",
-    "dev": "run() { n=${1:-TerminalCommandSimulation}; node --watch src/$n/$n.js; }; run"
+    "start": "run() { n=${1:-DiagonalMatrix}; node src/$n/$n.js; }; run",
+    "dev": "run() { n=${1:-DiagonalMatrix}; node --watch src/$n/$n.js; }; run"
   },
   "engines": {
     "node": ">=20"
